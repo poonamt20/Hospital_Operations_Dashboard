@@ -1,4 +1,3 @@
-# Hospital_Operations_Dashboard
 # Hospital Operations Dashboard | Power BI
 
 An interactive Power BI dashboard designed to analyse hospital operations, patient visits and billing performance. The project uses data analysis and visualisation to present key metrics and help understand hospital activity.
@@ -109,5 +108,3 @@ You can also view the exported PDF report and dashboard screenshots directly in 
 The objective of this project was to apply data analytics concepts to a hospital operations dataset, identify meaningful patterns and build an interactive dashboard that presents operational, patient and billing insights in an easy-to-understand format.
 
 ---
-
-**Created as a Data Analytics Portfolio Project using Power BI.**
